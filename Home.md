@@ -6,4 +6,4 @@ This project is sponsored by [cosmicradio.tv](http://cosmicradio.tv/)
 
 ## List of Contents
 
-* [[Requirements & Installation|Requirements&Installation]]
+* [[Requirements & Installation]]
