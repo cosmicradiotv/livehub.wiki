@@ -5,4 +5,4 @@
 
 # Usage
 
-* [[Adding Streams|Usage/Adding Streams]]
+* [[Adding Content|Usage/Adding Content]]
