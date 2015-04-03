@@ -41,7 +41,7 @@ Based on a hybrid between laravel's homestead and h5bp config. Reccomended to us
 		server_name live.example.com;
 		
 		# Path to files
-		root /sites/location.to.livehub/public;
+		root /sites/path.to.livehub/public;
 		index index.php index.html index.htm;
 		
 		charset utf-8;
@@ -75,3 +75,9 @@ Based on a hybrid between laravel's homestead and h5bp config. Reccomended to us
 		# Uncomment if h5bp base is in use
 		# include h5bp/basic.conf;
 	}
+
+## Enabling cron tasks
+
+`crontab -e -u www-data` (Change www-data to the user that runs php usually)
+
+`* * * * * php /sites/path.to.livehub/artisan schedule:run 1>> /dev/null 2>&1`
