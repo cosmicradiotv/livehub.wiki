@@ -5,4 +5,4 @@
 
 # Usage
 
-* [[Adding Content|Usage/Adding Content]]
+* [[Adding Content|Adding Content]]
