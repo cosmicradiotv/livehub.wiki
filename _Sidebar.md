@@ -1,3 +1,3 @@
-* Setup
-** [[Requirements & Installation]]
-** [[Updating]]
+* **Setup**
+    * [[Requirements & Installation]]
+    * [[Updating]]
