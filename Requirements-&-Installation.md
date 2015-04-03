@@ -22,6 +22,6 @@
 	* While developing keep gulp watch task running: `gulp`
 	* Also might be helpful to generate ide helpers file `php artisan ide-helper:generate`
 * For production:
-	* Generate assets: `gulp production`
+	* Generate assets: `gulp build:production`
 	* Optimize: `php artisan optimize`
 * Generate an user for yourself: `php artisan auth:create`
