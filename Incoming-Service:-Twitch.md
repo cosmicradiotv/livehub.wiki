@@ -3,6 +3,9 @@ Name | TwitchService
 Site | http://twitch.tv
 Embed URL | ✔
 Chat URL | ✔
+Start Time | ✔
+Title | ✔
+Scheduling | ✘
 
 ## Service Settings
 
