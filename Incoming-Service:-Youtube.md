@@ -3,6 +3,9 @@ Name | YoutubeService
 Site | http://youtube.com
 Embed URL | ✔
 Chat URL | ✘
+Start Time | ✔
+Title | ✔
+Scheduling | ✔
 
 ## Service Settings
 
