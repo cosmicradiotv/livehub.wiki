@@ -4,3 +4,9 @@ Service Name | Related Sites
 [[YoutubeService|Incoming Service: Youtube]] | [YouTube](http://youtube.com/)
 [[TwitchService|Incoming Service: Twitch]] | [Twitch](http://www.twitch.tv/)
 [[HlsService|Incoming Service: HLS]] | HLS live streams
+
+## Debugging
+
+### HTTPS errors
+
+Make sure a CA bundle can be found. For more info: http://docs.guzzlephp.org/en/latest/request-options.html#verify
