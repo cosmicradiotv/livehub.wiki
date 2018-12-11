@@ -1,6 +1,6 @@
 # Setup
 
-* [[Requirements & Installation]]
+* [[Requirements and Installation]]
 * [[Updating]]
 
 # Usage
